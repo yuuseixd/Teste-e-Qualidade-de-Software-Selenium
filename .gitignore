@@ -1,0 +1,33 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Cache do Pytest
+.pytest_cache/
+
+# Relatórios gerados (exceto o .gitkeep)
+reports/*.html
+reports/*.xml
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+
+# Configurações de IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# WebDriver Manager cache
+.wdm/
